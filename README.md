@@ -1,5 +1,7 @@
 # Multi-Model AI on Kubernetes
 
+> 📖 **Read the full documentation/walkthrough:** [bittublog.hashnode.dev](https://bittublog.hashnode.dev/project-multi-model-ai-on-kubernetes)
+
 A production-grade, local Kubernetes (Kind) platform designed to orchestrate, route, scale, and monitor multiple specialized AI models. The platform features an intelligent AI router, horizontal pod auto-scaling (HPA), circuit breaking, and a complete observability stack with Prometheus and Grafana.
 
 ---
